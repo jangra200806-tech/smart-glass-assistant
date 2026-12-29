@@ -1,0 +1,13 @@
+{
+  "name": "smartglass-assistant",
+  "version": "1.0.0",
+  "private": true,
+  "description": "SmartGlass Assistant - Your Smart Partner for Daily Work. An AI tool for Maa Mansa Devi Glass Works, Kaithal.",
+  "scripts": {
+    "dev": "npx vercel dev",
+    "check": "node --check api/chat.js && node --check api/search.js && node --check js/app.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

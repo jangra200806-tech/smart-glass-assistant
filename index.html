@@ -1,0 +1,495 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#102D4F">
+  <meta name="description" content="SmartGlass Assistant - Your Smart Partner for Daily Work. Maa Mansa Devi Glass Works, Kaithal ke roz ke kaam ke liye AI tool.">
+  <title>SmartGlass Assistant | Maa Mansa Devi Glass Works, Kaithal</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Seedha tool par jayein</a>
+
+  <div class="page-shell">
+    <header class="site-header">
+      <a class="brand" href="#main" aria-label="SmartGlass Assistant">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 48 48" fill="none">
+            <rect x="8" y="8" width="19" height="19" rx="5" fill="#FFFFFF" fill-opacity=".95"/>
+            <rect x="21" y="21" width="19" height="19" rx="5" fill="#48B8D8"/>
+            <path d="M35 5l1.6 4.4L41 11l-4.4 1.6L35 17l-1.6-4.4L29 11l4.4-1.6L35 5z" fill="#FFFFFF"/>
+          </svg>
+        </span>
+        <span class="brand-copy">
+          <span class="brand-name">SmartGlass <em>Assistant</em></span>
+          <span class="brand-tagline">Your Smart Partner for Daily Work</span>
+        </span>
+      </a>
+      <p class="header-badge">
+        <span class="pulse-dot" aria-hidden="true"></span>
+        Maa Mansa Devi Glass Works, Kaithal
+      </p>
+    </header>
+
+    <main id="main">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span> AI workspace for daily work</p>
+          <h1 id="hero-title">Har roz ka kaam,<br><span>smart tarike se.</span></h1>
+          <p class="hero-text">Customer reply se market search tak — Maa Mansa Devi Glass Works, Kaithal ke roz ke kaam ke liye ek simple, fast aur bharosemand AI assistant.</p>
+          <div class="hero-points" aria-label="Highlights">
+            <span>
+              <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4.5 10.5l3.4 3.4 7.6-8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              5 daily tools
+            </span>
+            <span>
+              <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4.5 10.5l3.4 3.4 7.6-8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              Hindi · Hinglish · English
+            </span>
+            <span>
+              <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4.5 10.5l3.4 3.4 7.6-8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              Mobile-ready
+            </span>
+          </div>
+        </div>
+
+        <aside class="hero-card" aria-label="SmartGlass Assistant overview">
+          <div class="hero-card-top">
+            <span class="mini-label">SmartGlass Assistant</span>
+            <span class="live-pill"><span aria-hidden="true"></span> AI Powered</span>
+          </div>
+          <p class="hero-card-title">Your Smart Partner<br>for Daily Work</p>
+          <div class="hero-stats">
+            <div><strong>5</strong><span>Tools</span></div>
+            <div><strong>3</strong><span>Bhashayein</span></div>
+            <div><strong>1</strong><span>Workspace</span></div>
+          </div>
+          <p class="hero-card-note">
+            <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M6.5 9V7a3.5 3.5 0 017 0v2M5 9h10v7H5z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            Rates aur totals hamesha aapke input se — AI khud se nahi banata.
+          </p>
+        </aside>
+      </section>
+
+      <section class="workspace" aria-label="SmartGlass Assistant tools">
+        <div class="tabs-wrap">
+          <div class="tabs" role="tablist" aria-label="SmartGlass tools">
+            <button class="tab is-active" id="tab-reply" type="button" role="tab" aria-selected="true" aria-controls="panel-reply" tabindex="0" data-tab="reply">
+              <span class="tab-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none"><path d="M5 6.5A2.5 2.5 0 017.5 4h9A2.5 2.5 0 0119 6.5v6a2.5 2.5 0 01-2.5 2.5H11l-4.5 4v-4h0A2.5 2.5 0 014 12.5v-6z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M8 8.5h8M8 11.5h5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+              </span>
+              <span class="tab-copy"><span class="tab-label">Customer Reply</span><span class="tab-sub">Polite reply</span></span>
+            </button>
+            <button class="tab" id="tab-quote" type="button" role="tab" aria-selected="false" aria-controls="panel-quote" tabindex="-1" data-tab="quote">
+              <span class="tab-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none"><path d="M7 3.5h7l4 4V19a1.5 1.5 0 01-1.5 1.5h-9A1.5 1.5 0 016 19V5A1.5 1.5 0 017.5 3.5z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M14 3.5V8h4M9 12h6M9 15.5h4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+              <span class="tab-copy"><span class="tab-label">Quotation</span><span class="tab-sub">Auto total</span></span>
+            </button>
+            <button class="tab" id="tab-plan" type="button" role="tab" aria-selected="false" aria-controls="panel-plan" tabindex="-1" data-tab="plan">
+              <span class="tab-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="8.5" stroke="currentColor" stroke-width="1.8"/><path d="M12 7.5V12l3 2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+              <span class="tab-copy"><span class="tab-label">Aaj ka Plan</span><span class="tab-sub">Time-blocked</span></span>
+            </button>
+            <button class="tab" id="tab-summary" type="button" role="tab" aria-selected="false" aria-controls="panel-summary" tabindex="-1" data-tab="summary">
+              <span class="tab-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none"><path d="M8 7h11M8 12h11M8 17h7" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/><circle cx="4.5" cy="7" r="1.2" fill="currentColor"/><circle cx="4.5" cy="12" r="1.2" fill="currentColor"/><circle cx="4.5" cy="17" r="1.2" fill="currentColor"/></svg>
+              </span>
+              <span class="tab-copy"><span class="tab-label">Requirement Summary</span><span class="tab-sub">Points + sawaal</span></span>
+            </button>
+            <button class="tab" id="tab-search" type="button" role="tab" aria-selected="false" aria-controls="panel-search" tabindex="-1" data-tab="search">
+              <span class="tab-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none"><circle cx="11" cy="11" r="6.5" stroke="currentColor" stroke-width="1.9"/><path d="M16 16l4 4" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/></svg>
+              </span>
+              <span class="tab-copy"><span class="tab-label">Market Search</span><span class="tab-sub">Top 5 + AI</span></span>
+            </button>
+          </div>
+        </div>
+
+        <!-- 1. CUSTOMER REPLY -->
+        <section class="panel is-active" id="panel-reply" role="tabpanel" aria-labelledby="tab-reply" tabindex="0">
+          <div class="panel-heading">
+            <div>
+              <p class="step-label">Tool 01</p>
+              <h2>Customer Reply</h2>
+              <p>Customer ka message paste karein, bhasha chunein aur turant polite reply paayein.</p>
+            </div>
+            <button class="btn btn-ghost btn-sm" type="button" data-example="reply">Example bharo</button>
+          </div>
+
+          <div class="workspace-grid">
+            <form class="card form-card" id="replyForm" data-output="replyOutput" novalidate>
+              <div class="field">
+                <label for="replyMessage">Customer ka message</label>
+                <textarea id="replyMessage" rows="6" maxlength="2000" placeholder="Jaise: Namaste, kya aap 10mm toughened glass ka partition lagate hain? Rate kya hai?" required></textarea>
+                <div class="field-meta">
+                  <span class="hint">Customer ke original shabd paste karein.</span>
+                  <span class="counter" data-counter-for="replyMessage">0 / 2000</span>
+                </div>
+              </div>
+
+              <div class="field">
+                <label for="replyLanguage">Reply ki bhasha</label>
+                <select id="replyLanguage">
+                  <option value="Hindi">Hindi</option>
+                  <option value="Hinglish" selected>Hinglish</option>
+                  <option value="English">English</option>
+                </select>
+              </div>
+
+              <div class="form-actions">
+                <button class="btn btn-primary" type="submit">
+                  <span class="btn-label">Polite reply banayein</span>
+                  <span class="spinner" aria-hidden="true"></span>
+                </button>
+                <button class="btn btn-ghost" type="button" data-reset-form="replyForm">Clear</button>
+              </div>
+              <p class="form-error" id="replyError" role="alert" hidden></p>
+            </form>
+
+            <div class="card result-card">
+              <div class="result-head">
+                <div>
+                  <p class="result-kicker">AI Reply</p>
+                  <h3>Ready-to-send reply</h3>
+                </div>
+                <button class="btn btn-copy" type="button" data-copy="replyOutput" disabled>Copy</button>
+              </div>
+              <div class="loading-state" data-loading hidden>
+                <span class="spinner spinner-dark" aria-hidden="true"></span>
+                <span>Reply likha ja raha hai...</span>
+              </div>
+              <div class="output" id="replyOutput" data-empty="true" aria-live="polite">
+                <div class="empty-state">
+                  <span class="empty-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none"><path d="M5 6.5A2.5 2.5 0 017.5 4h9A2.5 2.5 0 0119 6.5v6a2.5 2.5 0 01-2.5 2.5H11l-4.5 4v-4A2.5 2.5 0 014 12.5v-6z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg>
+                  </span>
+                  <p>Yahan aapka polite customer reply dikhega.</p>
+                  <span>Message likh kar “Polite reply banayein” dabayein.</span>
+                </div>
+              </div>
+              <p class="result-note">AI rate, offer, warranty ya delivery date khud se nahi banata.</p>
+            </div>
+          </div>
+        </section>
+
+        <!-- 2. QUOTATION -->
+        <section class="panel" id="panel-quote" role="tabpanel" aria-labelledby="tab-quote" tabindex="0" hidden>
+          <div class="panel-heading">
+            <div>
+              <p class="step-label">Tool 02</p>
+              <h2>Quotation</h2>
+              <p>Naam, item, size, quantity aur rate bharein — total JavaScript calculate karega, AI sirf message likhega.</p>
+            </div>
+            <span class="heading-chip">JS calculated total</span>
+          </div>
+
+          <div class="workspace-grid">
+            <form class="card form-card" id="quoteForm" data-output="quoteOutput" novalidate>
+              <div class="form-grid">
+                <div class="field field-span-2">
+                  <label for="quoteCustomer">Customer ka naam</label>
+                  <input id="quoteCustomer" type="text" maxlength="80" autocomplete="off" placeholder="Jaise: Ramesh Kumar" required>
+                </div>
+
+                <div class="field field-span-2">
+                  <label for="quoteItem">Item / kaam</label>
+                  <input id="quoteItem" type="text" maxlength="120" autocomplete="off" list="itemSuggestions" placeholder="Jaise: 12mm Toughened Glass Partition" required>
+                  <datalist id="itemSuggestions">
+                    <option value="Toughened Glass Partition"></option>
+                    <option value="Frameless Glass Partition"></option>
+                    <option value="Glass Shower Cubicle"></option>
+                    <option value="Mirror Fitting"></option>
+                    <option value="Aluminium Window"></option>
+                    <option value="UPVC Window"></option>
+                    <option value="ACP Cladding"></option>
+                    <option value="Steel Grill / Railing"></option>
+                  </datalist>
+                </div>
+
+                <div class="field">
+                  <label for="quoteWidth">Width (feet)</label>
+                  <input id="quoteWidth" type="number" inputmode="decimal" min="0.01" step="0.01" placeholder="12" required>
+                </div>
+
+                <div class="field">
+                  <label for="quoteHeight">Height (feet)</label>
+                  <input id="quoteHeight" type="number" inputmode="decimal" min="0.01" step="0.01" placeholder="9" required>
+                </div>
+
+                <div class="field">
+                  <label for="quoteQty">Quantity</label>
+                  <input id="quoteQty" type="number" inputmode="numeric" min="1" step="1" value="1" placeholder="1" required>
+                </div>
+
+                <div class="field">
+                  <label for="quoteRate">Rate per sq ft (₹)</label>
+                  <input id="quoteRate" type="number" inputmode="decimal" min="0.01" step="0.01" placeholder="150" required>
+                </div>
+
+                <div class="field field-span-2">
+                  <label for="quoteLanguage">Quotation message ki bhasha</label>
+                  <select id="quoteLanguage">
+                    <option value="Hinglish" selected>Hinglish</option>
+                    <option value="Hindi">Hindi</option>
+                    <option value="English">English</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="calc-box" aria-live="polite">
+                <div class="calc-head">
+                  <span class="calc-badge">JavaScript Live Calculation</span>
+                  <span class="calc-formula">Width × Height × Qty × Rate</span>
+                </div>
+                <div class="calc-grid">
+                  <div><span>Total area</span><strong id="quoteAreaDisplay">—</strong></div>
+                  <div><span>Rate / sq ft</span><strong id="quoteRateDisplay">—</strong></div>
+                  <div><span>Estimated total</span><strong id="quoteTotalDisplay">—</strong></div>
+                </div>
+              </div>
+              <p class="hint calc-hint">Total sirf yahan se calculate hota hai. AI ko exact figures diye jaate hain, badalne nahi diye jaate.</p>
+
+              <div class="form-actions">
+                <button class="btn btn-primary" type="submit" id="quoteSubmit" disabled>
+                  <span class="btn-label">Quotation message banayein</span>
+                  <span class="spinner" aria-hidden="true"></span>
+                </button>
+                <button class="btn btn-ghost" type="button" data-reset-form="quoteForm">Clear</button>
+              </div>
+              <p class="form-error" id="quoteError" role="alert" hidden></p>
+            </form>
+
+            <div class="card result-card">
+              <div class="result-head">
+                <div>
+                  <p class="result-kicker">Quotation Message</p>
+                  <h3>WhatsApp-ready estimate</h3>
+                </div>
+                <button class="btn btn-copy" type="button" data-copy="quoteOutput" disabled>Copy</button>
+              </div>
+              <div class="loading-state" data-loading hidden>
+                <span class="spinner spinner-dark" aria-hidden="true"></span>
+                <span>Quotation message likha ja raha hai...</span>
+              </div>
+              <div class="output" id="quoteOutput" data-empty="true" aria-live="polite">
+                <div class="empty-state">
+                  <span class="empty-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none"><path d="M7 3.5h7l4 4V19a1.5 1.5 0 01-1.5 1.5h-9A1.5 1.5 0 016 19V5A1.5 1.5 0 017.5 3.5z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M14 3.5V8h4M9 12h6M9 15.5h4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+                  </span>
+                  <p>Quotation message yahan aayega.</p>
+                  <span>Left side ke fields bharein — total upar live calculate hoga.</span>
+                </div>
+              </div>
+              <p class="result-note">Ye estimate hai; final price site measurement aur team confirmation ke baad.</p>
+            </div>
+          </div>
+        </section>
+
+        <!-- 3. AAJ KA PLAN -->
+        <section class="panel" id="panel-plan" role="tabpanel" aria-labelledby="tab-plan" tabindex="0" hidden>
+          <div class="panel-heading">
+            <div>
+              <p class="step-label">Tool 03</p>
+              <h2>Aaj ka Plan</h2>
+              <p>Kaamon ki list aur working hours daalein — time wala simple plan mil jayega.</p>
+            </div>
+            <button class="btn btn-ghost btn-sm" type="button" data-example="plan">Example bharo</button>
+          </div>
+
+          <div class="workspace-grid">
+            <form class="card form-card" id="planForm" data-output="planOutput" novalidate>
+              <div class="field">
+                <label for="planTasks">Aaj ke kaam (har line mein ek kaam)</label>
+                <textarea id="planTasks" rows="7" maxlength="1500" placeholder="Shop ka shutter kholna aur safai karna&#10;Ramesh ji ko callback karna&#10;Site measurement visit&#10;Pending enquiries ka jawab dena" required></textarea>
+                <div class="field-meta">
+                  <span class="hint">Maximum 12 kaam tak — seedhe aur chhote likhein.</span>
+                  <span class="counter" data-counter-for="planTasks">0 / 1500</span>
+                </div>
+              </div>
+
+              <div class="form-grid">
+                <div class="field">
+                  <label for="planStart">Kaam shuru karne ka time</label>
+                  <input id="planStart" type="time" value="09:00" required>
+                </div>
+                <div class="field">
+                  <label for="planEnd">Kaam khatam karne ka time</label>
+                  <input id="planEnd" type="time" value="18:00" required>
+                </div>
+              </div>
+
+              <div class="form-actions">
+                <button class="btn btn-primary" type="submit">
+                  <span class="btn-label">Time wala plan banayein</span>
+                  <span class="spinner" aria-hidden="true"></span>
+                </button>
+                <button class="btn btn-ghost" type="button" data-reset-form="planForm">Clear</button>
+              </div>
+              <p class="form-error" id="planError" role="alert" hidden></p>
+            </form>
+
+            <div class="card result-card">
+              <div class="result-head">
+                <div>
+                  <p class="result-kicker">Day Plan</p>
+                  <h3>Aaj ka time-blocked plan</h3>
+                </div>
+                <button class="btn btn-copy" type="button" data-copy="planOutput" disabled>Copy</button>
+              </div>
+              <div class="loading-state" data-loading hidden>
+                <span class="spinner spinner-dark" aria-hidden="true"></span>
+                <span>Din ka plan set kiya ja raha hai...</span>
+              </div>
+              <div class="output" id="planOutput" data-empty="true" aria-live="polite">
+                <div class="empty-state">
+                  <span class="empty-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="8.5" stroke="currentColor" stroke-width="1.7"/><path d="M12 7.5V12l3 2" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  </span>
+                  <p>Aapka time-blocked plan yahan dikhega.</p>
+                  <span>Kaam ki list aur start/end time bhar kar plan banayein.</span>
+                </div>
+              </div>
+              <p class="result-note">Plan sirf aapke diye kaam aur time window ke andar banta hai.</p>
+            </div>
+          </div>
+        </section>
+
+        <!-- 4. REQUIREMENT SUMMARY -->
+        <section class="panel" id="panel-summary" role="tabpanel" aria-labelledby="tab-summary" tabindex="0" hidden>
+          <div class="panel-heading">
+            <div>
+              <p class="step-label">Tool 04</p>
+              <h2>Requirement Summary</h2>
+              <p>Customer ka lamba message paste karein — short points aur baaki poochne wale sawaal milenge.</p>
+            </div>
+            <button class="btn btn-ghost btn-sm" type="button" data-example="summary">Example bharo</button>
+          </div>
+
+          <div class="workspace-grid">
+            <form class="card form-card" id="summaryForm" data-output="summaryOutput" novalidate>
+              <div class="field">
+                <label for="summaryMessage">Customer ka lamba message / requirement</label>
+                <textarea id="summaryMessage" rows="11" maxlength="4000" placeholder="Customer ka pura WhatsApp message ya requirement yahan paste karein..." required></textarea>
+                <div class="field-meta">
+                  <span class="hint">Kam se kam 30 characters likhein.</span>
+                  <span class="counter" data-counter-for="summaryMessage">0 / 4000</span>
+                </div>
+              </div>
+
+              <div class="form-actions">
+                <button class="btn btn-primary" type="submit">
+                  <span class="btn-label">Summary aur sawaal nikalein</span>
+                  <span class="spinner" aria-hidden="true"></span>
+                </button>
+                <button class="btn btn-ghost" type="button" data-reset-form="summaryForm">Clear</button>
+              </div>
+              <p class="form-error" id="summaryError" role="alert" hidden></p>
+            </form>
+
+            <div class="card result-card">
+              <div class="result-head">
+                <div>
+                  <p class="result-kicker">Requirement Brief</p>
+                  <h3>Short points + baaki sawaal</h3>
+                </div>
+                <button class="btn btn-copy" type="button" data-copy="summaryOutput" disabled>Copy</button>
+              </div>
+              <div class="loading-state" data-loading hidden>
+                <span class="spinner spinner-dark" aria-hidden="true"></span>
+                <span>Requirement ko short points mein badla ja raha hai...</span>
+              </div>
+              <div class="output" id="summaryOutput" data-empty="true" aria-live="polite">
+                <div class="empty-state">
+                  <span class="empty-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none"><path d="M8 7h11M8 12h11M8 17h7" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><circle cx="4.5" cy="7" r="1.2" fill="currentColor"/><circle cx="4.5" cy="12" r="1.2" fill="currentColor"/><circle cx="4.5" cy="17" r="1.2" fill="currentColor"/></svg>
+                  </span>
+                  <p>Summary aur pending sawaal yahan aayenge.</p>
+                  <span>Lamba message paste karke summary banayein.</span>
+                </div>
+              </div>
+              <p class="result-note">Sirf message mein di gayi baatein; missing cheezein sawaalon mein aayengi.</p>
+            </div>
+          </div>
+        </section>
+
+        <!-- 5. MARKET SEARCH -->
+        <section class="panel" id="panel-search" role="tabpanel" aria-labelledby="tab-search" tabindex="0" hidden>
+          <div class="panel-heading">
+            <div>
+              <p class="step-label">Tool 05</p>
+              <h2>Market Search</h2>
+              <p>SerpAPI se top 5 web results, Groq se short summary aur neeche original source links.</p>
+            </div>
+            <button class="btn btn-ghost btn-sm" type="button" data-example="search">Example bharo</button>
+          </div>
+
+          <div class="workspace-grid">
+            <form class="card form-card" id="searchForm" data-output="searchOutput" novalidate>
+              <div class="field">
+                <label for="searchQuery">Kya search karna hai?</label>
+                <input id="searchQuery" type="text" maxlength="200" autocomplete="off" placeholder="Jaise: toughened glass partition price per sq ft India" required>
+                <div class="field-meta">
+                  <span class="hint">Chhota aur clear query likhein.</span>
+                  <span class="counter" data-counter-for="searchQuery">0 / 200</span>
+                </div>
+              </div>
+
+              <div class="search-tips">
+                <span class="tips-title">Search ideas</span>
+                <div class="tip-chips">
+                  <button type="button" class="chip" data-search-fill="toughened glass partition price per sq ft India">Toughened glass rate</button>
+                  <button type="button" class="chip" data-search-fill="UPVC vs aluminium windows India">UPVC vs Aluminium</button>
+                  <button type="button" class="chip" data-search-fill="ACP cladding latest design trends India">ACP cladding trends</button>
+                </div>
+              </div>
+
+              <div class="form-actions">
+                <button class="btn btn-primary" type="submit">
+                  <span class="btn-label">Top 5 results search karein</span>
+                  <span class="spinner" aria-hidden="true"></span>
+                </button>
+                <button class="btn btn-ghost" type="button" data-reset-form="searchForm">Clear</button>
+              </div>
+              <p class="form-error" id="searchError" role="alert" hidden></p>
+            </form>
+
+            <div class="card result-card">
+              <div class="result-head">
+                <div>
+                  <p class="result-kicker">Web + AI</p>
+                  <h3>AI summary aur source links</h3>
+                </div>
+                <button class="btn btn-copy" type="button" data-copy="searchOutput" disabled>Copy</button>
+              </div>
+              <div class="loading-state" data-loading hidden>
+                <span class="spinner spinner-dark" aria-hidden="true"></span>
+                <span data-loading-text>Top results aur AI summary laaye ja rahe hain...</span>
+              </div>
+              <div class="output" id="searchOutput" data-empty="true" aria-live="polite">
+                <div class="empty-state">
+                  <span class="empty-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none"><circle cx="11" cy="11" r="6.5" stroke="currentColor" stroke-width="1.7"/><path d="M16 16l4 4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+                  </span>
+                  <p>Search summary aur top 5 source links yahan aayenge.</p>
+                  <span>Market ka trend ya rate confirm karne ke liye query likhein.</span>
+                </div>
+              </div>
+              <p class="result-note">Summary sirf search snippets par based hoti hai; original source link zaroor kholen.</p>
+            </div>
+          </div>
+        </section>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>Maa Mansa Devi Glass Works, Kaithal</p>
+      <p class="footer-note">SmartGlass Assistant · Your Smart Partner for Daily Work</p>
+    </footer>
+  </div>
+</body>
+</html>
